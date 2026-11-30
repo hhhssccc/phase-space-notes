@@ -10,6 +10,7 @@ tags:
   - 马尔可夫链
   - Metropolis 算法
 featured: false
+homeLeadEligible: false
 draft: false
 related: []
 backlinks: []
