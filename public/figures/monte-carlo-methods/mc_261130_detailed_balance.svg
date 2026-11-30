@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="166" viewBox="0 0 250 166" role="img" aria-labelledby="title desc">
+  <title id="title">细致平衡</title>
+  <desc id="desc">三个状态 a、b、c 之间每一对都画有两条相反方向的箭头，表示逐对平衡。</desc>
+  <rect width="250" height="166" rx="8" fill="#fcfbf8"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.2" markerHeight="6.2" orient="auto">
+      <path d="M 1 1 L 7 4 L 1 7" fill="none" stroke="#226570" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="#226570" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)">
+    <path d="M 106.9 45.6 L 54.7 112.6"/>
+    <path d="M 62.1 118.4 L 114.3 51.4"/>
+    <path d="M 67.5 138.7 L 182.5 138.7"/>
+    <path d="M 182.5 129.3 L 67.5 129.3"/>
+    <path d="M 195.3 112.6 L 143.1 45.6"/>
+    <path d="M 135.7 51.4 L 187.9 118.4"/>
+  </g>
+  <g stroke="#27333a" stroke-width="1.9" fill="#fcfbf8">
+    <circle cx="125" cy="30" r="18.5"/>
+    <circle cx="44" cy="134" r="18.5"/>
+    <circle cx="206" cy="134" r="18.5"/>
+  </g>
+  <g fill="#27333a" font-family="Georgia, serif" font-size="24" font-style="italic" text-anchor="middle">
+    <text x="125" y="37">a</text>
+    <text x="44" y="141">b</text>
+    <text x="206" y="141">c</text>
+  </g>
+</svg>

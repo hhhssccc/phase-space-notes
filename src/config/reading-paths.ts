@@ -25,6 +25,7 @@ export const readingPaths: ReadingPath[] = [
     steps: [
       { id: 'information-entropy-and-everything', purpose: '从信息与不确定性建立熵的直觉。' },
       { id: 'maximum-entropy-and-statistical-ensembles', purpose: '把最大熵原理用于不同约束，得到三种系综。' },
+      { id: 'monte-carlo-methods', purpose: '从已知的玻尔兹曼权重出发，用 Metropolis 算法抽取平衡态样本。' },
       { id: 'quantum-gas', purpose: '用占据数研究 Bose–Einstein 与 Fermi–Dirac 分布。' },
     ],
   },

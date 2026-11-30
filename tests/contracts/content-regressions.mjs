@@ -25,8 +25,9 @@ if (!essayHtml.includes('class="article-prose" data-math-display="ruled"')) {
 }
 
 const markov = searchEntries(index, 'Markov');
-assert.equal(markov[0].entry.title, 'Jones 多项式：从辫群到纽结不变量');
-assert.ok(markov[0].section.slug.includes('markov'));
+assert.ok(markov.some(match => match.entry.title === 'Jones 多项式：从辫群到纽结不变量' && match.section.slug.includes('markov')));
+assert.ok(markov.some(match => match.entry.title === 'MC' && match.section.slug === 'markov-chain'));
+assert.equal(searchEntries(index, 'Markov 变换')[0].entry.title, 'Jones 多项式：从辫群到纽结不变量');
 assert.ok(searchEntries(index, 'Ｍａｒｋｏｖ').length > 0);
 assert.equal(searchEntries(index, '<script>alert(1)</script>').length, 0);
 assert.equal(searchEntries(index, '不存在的词xyz123').length, 0);

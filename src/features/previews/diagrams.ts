@@ -159,7 +159,22 @@ function collisionHistory() {
     text(570, 128, '2τ', ink, 25);
 }
 
+function monteCarloQuarterDisk() {
+  const x0 = 175, y0 = 315, side = 265;
+  const points = [
+    [67, 95], [34, 23], [80, 35], [49, 62], [93, 22], [13, 74], [27, 46],
+    [61, 17], [76, 77], [6, 48], [94, 89], [51, 34], [35, 92], [81, 61],
+    [15, 15], [55, 82], [28, 72], [91, 47], [9, 91], [72, 8], [39, 53],
+    [21, 32], [67, 49], [47, 6], [87, 72], [58, 97], [37, 13], [96, 58],
+  ];
+  const square = '<rect x="175" y="50" width="265" height="265" fill="none" stroke="' + gray + '" stroke-width="3"/>';
+  const arc = path('M175 50 A265 265 0 0 1 440 315', ink, 3);
+  const samples = points.map(([x, y]) => dot(x0 + side*x/100, y0 - side*y/100, x*x + y*y <= 10000 ? blue : orange, 5)).join('');
+  return square + arc + samples + text(307, 367, 'a/b ≈ π/4', ink, 26);
+}
+
 export const previewDiagrams: Record<string, { label: string; draw: () => string }> = {
+  'monte-carlo-methods': { label: '用正方形内落入四分之一圆的点数比例估计 π/4', draw: monteCarloQuarterDisk },
   'hard-sphere-boltzmann-equation': { label: '三条粒子轨迹在两个时间层中先后碰撞', draw: collisionHistory },
   'special-functions': {label:'Gamma 函数与整数阶乘',draw:specialFunctions},
   'grover-subtraction': {label:'QiGA 的四组振幅',draw:qiga},

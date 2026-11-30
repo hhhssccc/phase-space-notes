@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="166" viewBox="0 0 250 166" role="img" aria-labelledby="title desc">
+  <title id="title">整体平衡</title>
+  <desc id="desc">三个状态由单向箭头连成 a 到 b 到 c 再回到 a 的循环，表示整体平衡允许循环概率流。</desc>
+  <rect width="250" height="166" rx="8" fill="#fcfbf8"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.2" markerHeight="6.2" orient="auto">
+      <path d="M 1 1 L 7 4 L 1 7" fill="none" stroke="#226570" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="#226570" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)">
+    <path d="M 110.3 48.9 L 58.7 115.1"/>
+    <path d="M 68 134 L 182 134"/>
+    <path d="M 191.3 115.1 L 139.7 48.9"/>
+  </g>
+  <g stroke="#27333a" stroke-width="1.9" fill="#fcfbf8">
+    <circle cx="125" cy="30" r="18.5"/>
+    <circle cx="44" cy="134" r="18.5"/>
+    <circle cx="206" cy="134" r="18.5"/>
+  </g>
+  <g fill="#27333a" font-family="Georgia, serif" font-size="24" font-style="italic" text-anchor="middle">
+    <text x="125" y="37">a</text>
+    <text x="44" y="141">b</text>
+    <text x="206" y="141">c</text>
+  </g>
+</svg>

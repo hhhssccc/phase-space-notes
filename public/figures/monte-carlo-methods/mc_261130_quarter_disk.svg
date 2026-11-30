@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="184" viewBox="0 0 208 184" role="img" aria-labelledby="title desc">
+  <title id="title">四分之一圆与外接正方形</title>
+  <desc id="desc">弧线在单位正方形内截出以左下角为圆心的四分之一圆。实线围出取面积的圆内区域，虚线补出正方形。</desc>
+  <rect width="208" height="184" rx="8" fill="#fcfbf8"/>
+  <path d="M 37 149 L 37 23 A 126 126 0 0 1 163 149 Z" fill="#dceae7"/>
+  <path d="M 37 23 H 163 V 149" fill="none" stroke="#879492" stroke-width="1.6" stroke-dasharray="4 5"/>
+  <path d="M 37 23 V 149 H 163" fill="none" stroke="#27333a" stroke-width="2.2"/>
+  <path d="M 37 23 A 126 126 0 0 1 163 149" fill="none" stroke="#226570" stroke-width="2.6"/>
+</svg>
